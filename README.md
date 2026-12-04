@@ -30,6 +30,6 @@ A rule-based Python learning project for **2026CSAE100 – Computational Thinkin
 * Choose `2` (View saved trips) and `3` (Exit)
 
 ## Notes
-* All costs are illustrative per-person INR estimates starting from Delhi, not live travel bookings.
+* All costs are illustrative per-person INR estimates starting from Delhi, not live-travel bookings.
 * `sample_trips.csv` is example data; running the app writes to `trips.csv`.
 * Acknowledgment: ChatGPT assisted with initial scaffolding; team members reviewed, adapted, and verified all submitted files.
