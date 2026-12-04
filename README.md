@@ -2,11 +2,11 @@
 A rule-based Python learning project for **2026CSAE100 – Computational Thinking and Programming** (Bennett University, Academic Year 2026–27). Uses Python's standard library (`csv`, `datetime`) with no external APIs or packages.
 
 ## Team Members
-* **Divisha Singh** (`S26CSEU3617`) – Team Leader & Project Integration
-* **Ishant Agarwal** (`S26CSEU2772`) – Python Developer & Recommendation Logic
-* **Aanya Maurya** (`S26CSEU3615`) – Destination Research & Budget Calculation
-* **Khaitan Saini** (`S26CSEU2735`) – Itinerary Generation & CSV File Handling
-* **Piyush Sharma** (`S26CSEU2756`) – Testing, Input Validation & Documentation
+* **Divisha Singh** (`S26CSEU3617`) – Team Lead & Project Integration.
+* **Ishant Agarwal** (`S26CSEU2772`) – Python Developer & Recommendation Logic.
+* **Aanya Maurya** (`S26CSEU3615`) – Destination Research & Budget Calculation.
+* **Khaitan Saini** (`S26CSEU2735`) – Itinerary Generation & CSV File Handling.
+* **Piyush Sharma** (`S26CSEU2756`) – Testing, Input Validation & Documentation.
 
 ## Run Instructions
 1. Extract the folder and open it in VS Code or a terminal.
