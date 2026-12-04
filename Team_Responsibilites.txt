@@ -1,6 +1,6 @@
 2026CSAE100 - Computational Thinking and Programming (Milestone 2)
 Project: AI Trip Planner - Rule-Based Travel Recommendation System
-Assigned responsibilities — confirm actual contributions:
+Assigned responsibilities — confirmed actual contributions:
 
 Divisha Singh (S26CSEU3617)
 Team Leader & Project Integration
